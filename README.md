@@ -1,5 +1,8 @@
 # Service Mesh API Specification
 
+> This repository has moved to [service-mesh/spec](https://github.com/Paymentbox-com/service-mesh/tree/main/spec) and is archived. Its releases are
+> tagged `spec/vX.Y.Z`.
+
 The Service Mesh API Specification is a contract between application code and a transport-specific 
 runtime designed to make implementing a service mesh architecture easier and more straightforward. It
 does this by cleanly separating the concerns of transport logic and application layer protocols, enabling
